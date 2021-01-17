@@ -8,8 +8,6 @@ ___
 ## [Lista de Figuras](https://github.com/LuisGerardo814/Reposy/wiki/Lista-de-Figuras)
 ## [Lista de Tablas](https://github.com/LuisGerardo814/Reposy/wiki/Lista-de-Tablas)
 ## [Introducción](https://github.com/LuisGerardo814/Reposy/wiki/Introducción)
-## [Alcance](https://github.com/LuisGerardo814/Reposy/wiki/Alcance)
-## [Obejetivo](https://github.com/LuisGerardo814/Reposy/wiki/Objetivo)
 ## [Participantes del Proyecto](https://github.com/LuisGerardo814/Reposy/wiki/Participantes-del-proyecto)
 ## [Descripción del Sistema Actual ](https://github.com/LuisGerardo814/Reposy/wiki/Descripci%C3%B3n-del-Sistema-Actual)
 ## [Objetivo del Sistema ](https://github.com/LuisGerardo814/Reposy/wiki/Objetivo-del-Sistema)
