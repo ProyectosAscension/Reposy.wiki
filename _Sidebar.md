@@ -1,4 +1,4 @@
-## [Home](https://github.com/Karina-Vsqz/Reposy/wiki)
+## [Home](https://github.com/LuisGerardo814/Reposy/wiki)
 ## **Bienvenida**
 ___
 # Proyecto Final
