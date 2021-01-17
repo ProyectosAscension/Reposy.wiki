@@ -9,7 +9,7 @@ ___
 
  | **Nombre** | **Rol** | 
   |------------|-----|
-  |@DamGL| Lider del Proyecto :+1:
+  |@DamGL| Lider del Proyecto :information_desk_person:
   |@AxayacatlS     |Programador :computer:
   |@LuisGerardo814| Programador  :computer:
   |@Danae| Programador  :computer:
