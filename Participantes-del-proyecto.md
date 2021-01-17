@@ -12,4 +12,4 @@ ___
   |Programador | Danae Lizbeth Feria Perez | **DYNAMITE**| 
   |Programador | Axayacatl Gonzalo Santiago Pimentel| **DYNAMITE**| 
   |Programador | Andres Adrian Gonzalez Gonzalez | **DYNAMITE**| 
-  |Cliente | Joani Enriquez  | **DYNAMITE**|
+  |Cliente | Joani Enriquez  | ![Imagen1](https://github.com/LuisGerardo814/Reposy/blob/master/imagen_wiki/Imagen1.jpg)|
