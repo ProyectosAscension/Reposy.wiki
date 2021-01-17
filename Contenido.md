@@ -2,9 +2,9 @@
 ***
 INTRODUCCION	2
 
-    -ALCANCE:	2
+  - ALCANCE:	2
 
-    -OBJETIVO:	2
+  - OBJETIVO:	2
 
 PRODUCTO DRS	2
 
@@ -42,7 +42,7 @@ Plan de Calidad	44
 
 Tareas del Plan de Calidad	47
 
-    -NODOS PREDICADOS	50
+  - NODOS PREDICADOS	50
 
 Test Case (Test link)	51
 
@@ -54,7 +54,7 @@ Producto DRA	61
 
 Vistas de Casos de Usos	61
 
-    -Usuario	62
+  - Usuario	62
 
 DIAGRAMA DE CLASES	68
 
@@ -72,7 +72,7 @@ CONCLUSIÓN	73
 
 Anexos Cierre	74
 
-    -Acta de acuerdo de las reuniones	74
+  - Acta de acuerdo de las reuniones	74
 
 Acronimos	75
 
