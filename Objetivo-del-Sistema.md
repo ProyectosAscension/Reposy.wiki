@@ -6,4 +6,4 @@
 
 ![imge2](https://github.com/LuisGerardo814/Reposy/blob/master/imagen_wiki/imge2.png)
 
-![imge2](https://github.com/LuisGerardo814/Reposy/blob/master/imagen_wiki/imge2.png)
+![imge2](https://github.com/LuisGerardo814/Reposy/blob/master/imagen_wiki/imge3.png)
