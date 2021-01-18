@@ -4,9 +4,7 @@
 
 **Requisistos de almacenamiento de información**
 
-![Imagen12](https://github.com/LuisGerardo814/Reposy/blob/master/imagen_wiki/Imagen12.png)
-
-_imagen 7Requisitos de información_
+![imge5](https://github.com/LuisGerardo814/Reposy/blob/master/imagen_wiki/imge5.png)
 
 | RI-01 | Información sobre pedidos y productos|
 |---------|-----------------|
