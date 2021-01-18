@@ -1,78 +1,78 @@
 ### CONTENIDO
 ***
-INTRODUCCION	2
+INTRODUCCION	
 
-  - ALCANCE:	2
+  - ALCANCE:	
 
-  - OBJETIVO:	2
+  - OBJETIVO:	
 
-PRODUCTO DRS	2
+PRODUCTO DRS	
 
-PARTICIPANTES EN EL PROYECTO	2
+PARTICIPANTES EN EL PROYECTO	
 
-Descripción del sistema actual	3
+Descripción del sistema actual	
 
-OBJETIVOS DEL SISTEMA	4
+OBJETIVOS DEL SISTEMA	
 
-Contrato de lanzamiento del equipo de desarrollo	6
+Contrato de lanzamiento del equipo de desarrollo	
 
-CATALOGO DE REQUISITOS DEL SISTEMA	7
+CATALOGO DE REQUISITOS DEL SISTEMA	
 
-REQUISISTOS DE ALMACENAMIENTO DE INFORMACION	9
+REQUISISTOS DE ALMACENAMIENTO DE INFORMACION	
 
-REQUISITOS FUNCIONALES	11
+REQUISITOS FUNCIONALES	
 
-DIAGRAMA DE CASO DE USO	14
+DIAGRAMA DE CASO DE USO	
 
-DEFINICIÓN DE ACTORES	16
+DEFINICIÓN DE ACTORES	
 
-CASOS DE USO DEL SISTEMA	17
+CASOS DE USO DEL SISTEMA	
 
-REQUISITOS NO FUNCIONALES	33
+REQUISITOS NO FUNCIONALES	
 
-Matriz de rastreabilidad objetivos/requisitos	39
+Matriz de rastreabilidad objetivos/requisitos	
 
-Planeación	40
+Planeación	
 
-Estructura de desglose de proyecto	40
+Estructura de desglose de proyecto	
 
-Diagrama de actividades de Gantt	41
+Diagrama de actividades de Gantt	
 
-Plan de Calidad	44
+Plan de Calidad	
 
-Tareas del Plan de Calidad	47
+Tareas del Plan de Calidad	
 
-  - NODOS PREDICADOS	50
+  - NODOS PREDICADOS	
 
-Test Case (Test link)	51
+Test Case (Test link)	
 
-Costos de desarrollo del proyecto	58
+Costos de desarrollo del proyecto	
 
-Rol y perfil del equipo de desarrollo	60
+Rol y perfil del equipo de desarrollo	
 
-Producto DRA	61
+Producto DRA	
 
-Vistas de Casos de Usos	61
+Vistas de Casos de Usos	
 
-  - Usuario	62
+  - Usuario	
 
-DIAGRAMA DE CLASES	68
+DIAGRAMA DE CLASES	
 
-Vistas de proceso	69
+Vistas de proceso	
 
-Vistas de implementación	70
+Vistas de implementación	
 
-Gestión de Repositorios Servidor de producción	71
+Gestión de Repositorios Servidor de producción	
 
-Metodología de desarrollo	72
+Metodología de desarrollo	
 
-Metodologia de desarrollo Ejecución	72
+Metodologia de desarrollo Ejecución	
 
-CONCLUSIÓN	73
+CONCLUSIÓN	
 
-Anexos Cierre	74
+Anexos Cierre	
 
-  - Acta de acuerdo de las reuniones	74
+  - Acta de acuerdo de las reuniones	
 
-Acronimos	75
+Acronimos	
 
