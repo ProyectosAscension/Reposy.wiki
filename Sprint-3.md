@@ -24,6 +24,10 @@ Sprint 3
 
 *Ilustración codigo productos*
 
+![menu compra](https://github.com/LuisGerardo814/Reposy/blob/master/imagen_wiki/ImagenesEjecucion/productos_codigo1.png)
+
+*Ilustración codigo productos*
+
 ## *Pruebas*
 
 ![menu compra](https://github.com/LuisGerardo814/Reposy/blob/master/imagen_wiki/ImagenesEjecucion/ordenes_html.png)
@@ -37,6 +41,13 @@ Sprint 3
 ![menu compra](https://github.com/LuisGerardo814/Reposy/blob/master/imagen_wiki/ImagenesEjecucion/productos_html1.png)
 
 *Ilustración prueba productos*
+![menu compra](https://github.com/LuisGerardo814/Reposy/blob/master/imagen_wiki/ImagenesEjecucion/productos_html2.png)
+
+*Ilustración prueba productos1*
+
+![menu compra](https://github.com/LuisGerardo814/Reposy/blob/master/imagen_wiki/ImagenesEjecucion/productos_html3.png)
+
+*Ilustración prueba productos2*
 
 ## *Pruebas Test Rail*
 
