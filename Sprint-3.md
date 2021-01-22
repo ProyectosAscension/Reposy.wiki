@@ -27,10 +27,6 @@ Sprint 3
 
 *Ilustración prueba ordenes*
 
-![menu compra](https://github.com/LuisGerardo814/Reposy/blob/master/imagen_wiki/ImagenesEjecucion/pago_html.png)
-
-*Ilustración prueba pago*
-
 ![menu compra](https://github.com/LuisGerardo814/Reposy/blob/master/imagen_wiki/ImagenesEjecucion/productos_html1.png)
 
 *Ilustración prueba productos*
