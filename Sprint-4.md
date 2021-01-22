@@ -5,30 +5,32 @@
 
 *Ilustración 140 Diseño Sprint 4*
 
+![iniciousuario](https://github.com/LuisGerardo814/Reposy/blob/master/imagen_wiki/ImagenesEjecucion/iniciousuario_html.png)
+
+*Ilustración registro usuario usuario*
+
 ## **Codificación**
 
-![image](https://user-images.githubusercontent.com/62117067/104834031-6e917d80-5862-11eb-9e28-31b582dbceb9.png)
+![iniciousuario](https://github.com/LuisGerardo814/Reposy/blob/master/imagen_wiki/ImagenesEjecucion/registro_codigo.png)
 
-*Ilustración 141 Codificación Sprint 4*
+*Ilustración codigo registro*
 
-![image](https://user-images.githubusercontent.com/62117067/104834061-adbfce80-5862-11eb-8670-b2c4d9cba203.png)
+![iniciousuario](https://github.com/LuisGerardo814/Reposy/blob/master/imagen_wiki/ImagenesEjecucion/registro_codigo2.png)
 
-*Ilustración 142 Index Sprint 4*
+*Ilustración codigo registro*
 
-![image](https://user-images.githubusercontent.com/62117067/104834078-c8924300-5862-11eb-95fd-e44041ed3b71.png)
+![iniciousuario](https://github.com/LuisGerardo814/Reposy/blob/master/imagen_wiki/ImagenesEjecucion/ubicacion_codigo.png)
 
-*Ilustración 143 Ayuda Sprint 4*
+*Ilustración codigo ubicacion*
 
 ## **Pruebas**
 
-![image](https://user-images.githubusercontent.com/62117067/104834100-f4152d80-5862-11eb-98ed-173bb0dbbe5f.png)
+![iniciousuario](https://github.com/LuisGerardo814/Reposy/blob/master/imagen_wiki/ImagenesEjecucion/registro_html.png)
 
-*Ilustración 144 Prueba Sprint 4*
+*Ilustración prueba registro de usuario*
 
-![image](https://user-images.githubusercontent.com/62117067/104834113-0a22ee00-5863-11eb-879c-7ba523e18beb.png)
+![iniciousuario](https://github.com/LuisGerardo814/Reposy/blob/master/imagen_wiki/ImagenesEjecucion/ubicacion_html.png)
 
-*Ilustración 145 Información Sprint 4*
+*Ilustración prueba de aubicacion*
 
-![image](https://user-images.githubusercontent.com/62117067/104834125-19a23700-5863-11eb-84ae-c3bff1e8dc98.png)
 
-*Ilustración 146 Contactos, Ayuda Acerca de*
