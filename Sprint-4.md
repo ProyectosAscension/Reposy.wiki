@@ -7,6 +7,9 @@
 
 ## **Codificación**
 
+![menu compra](https://github.com/LuisGerardo814/Reposy/blob/master/imagen_wiki/ImagenesEjecucion/pago_codigo.png)
+
+*Ilustración codigo pago*
 
 ![iniciousuario](https://github.com/LuisGerardo814/Reposy/blob/master/imagen_wiki/ImagenesEjecucion/ubicacion_codigo.png)
 
