@@ -35,6 +35,10 @@
 
 *Ilustración Prueba inicio usuario Sprint 1# *
 
+![iniciousuario](https://github.com/LuisGerardo814/Reposy/blob/master/imagen_wiki/ImagenesEjecucion/registro_html.png)
+
+*Ilustración prueba registro de usuario*
+
 ![pruebalogin](https://github.com/LuisGerardo814/Reposy/blob/master/imagen_wiki/ImagenesEjecucion/login_html.png)
 
 *Ilustración prueba login Sprint 1 Iniciar Sección*
