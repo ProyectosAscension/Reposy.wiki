@@ -1,6 +1,6 @@
 # Sprint 2
 
-**Diseño
+# Diseño
 
 ![inicio](https://github.com/LuisGerardo814/Reposy/blob/master/imagen_wiki/ImagenesEjecucion/inicio_html.png)
 
