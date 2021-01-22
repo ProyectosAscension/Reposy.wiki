@@ -1,10 +1,6 @@
 # Sprint 4
 ## **Diseño**
 
-![image](https://user-images.githubusercontent.com/62117067/104834024-689b9c80-5862-11eb-89a6-e059c164a3d1.png)
-
-*Ilustración 140 Diseño Sprint 4*
-
 ![iniciousuario](https://github.com/LuisGerardo814/Reposy/blob/master/imagen_wiki/ImagenesEjecucion/iniciousuario_html.png)
 
 *Ilustración registro usuario usuario*
