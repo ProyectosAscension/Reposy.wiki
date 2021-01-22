@@ -14,9 +14,7 @@
 
 ## **Pruebas**
 
-![iniciousuario](https://github.com/LuisGerardo814/Reposy/blob/master/imagen_wiki/ImagenesEjecucion/registro_html.png)
 
-*Ilustración prueba registro de usuario*
 
 ![iniciousuario](https://github.com/LuisGerardo814/Reposy/blob/master/imagen_wiki/ImagenesEjecucion/ubicacion_html.png)
 
