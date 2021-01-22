@@ -1,38 +1,41 @@
 # Sprint 2
-## *Diseño*
 
 ![image](https://user-images.githubusercontent.com/62117067/104831485-f9687d00-584e-11eb-8408-3478076beeba.png)
 
 *Ilustración 116 Diseño*
+**Diseño
 
-![image](https://user-images.githubusercontent.com/62117067/104832279-d2617980-5855-11eb-83f8-646de5c80fe5.png)
+![inicio](https://github.com/LuisGerardo814/Reposy/blob/master/imagen_wiki/ImagenesEjecucion/inicio_html.png)
 
-*Ilustración 117 Diseño Sprint 2*
+*Ilustración inicio_html*
 
 ## *Codificación*
 
-![image](https://user-images.githubusercontent.com/62117067/104832268-beb61300-5855-11eb-89fc-8f83369909ce.png)
+![cod mensaje](https://github.com/LuisGerardo814/Reposy/blob/master/imagen_wiki/ImagenesEjecucion/mensajes_codigo1.png)
 
-*Ilustración 118 Codificación Sprint 2 Index*
+*Ilustración codigo mensaje*
 
-![image](https://user-images.githubusercontent.com/62117067/104832288-e6a57680-5855-11eb-9b4f-238decfd0dc1.png)
+![cod mensaje2](https://github.com/LuisGerardo814/Reposy/blob/master/imagen_wiki/ImagenesEjecucion/mensajes_codigo2.png)
 
-*Ilustración 119 Prueba Codificación Sprint 2 Header*
+*Ilustración codigo mensaje2*
 
-![image](https://user-images.githubusercontent.com/62117067/104832296-ee651b00-5855-11eb-9623-f4abc6b74574.png)
+![menucompra](https://github.com/LuisGerardo814/Reposy/blob/master/imagen_wiki/ImagenesEjecucion/menucompra_codigo.png)
 
-*Ilustración 120 Codificación Sprint 2 footer*
-
+*Ilustración codigo menu compra*
 
 ## *Pruebas*
 
-![image](https://user-images.githubusercontent.com/62117067/104832361-2b311200-5856-11eb-87d3-58b0501d49b3.png)
+![mensaje1](https://github.com/LuisGerardo814/Reposy/blob/master/imagen_wiki/ImagenesEjecucion/mensajes_html1.png)
 
-*Ilustración 121 Pruebas de Codificación del Sprint 2*
+*Ilustración prueba mensaje*
 
-![image](https://user-images.githubusercontent.com/62117067/104832365-2ec49900-5856-11eb-9a25-13be1cfe89be.png)
+![mensajes2](https://github.com/LuisGerardo814/Reposy/blob/master/imagen_wiki/ImagenesEjecucion/mensajes_html2.png)
 
-*Ilustración 122 Prueba 2 de la Codificación Sprint 2¨*
+*Ilustración prueba mensaje*
+
+![menu compra](https://github.com/LuisGerardo814/Reposy/blob/master/imagen_wiki/ImagenesEjecucion/menucompra_html.png)
+
+*Ilustración prueba menu compra*
 
 ## *PRUEBAS EN EL TEST RAIL*
 
