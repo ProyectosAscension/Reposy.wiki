@@ -12,9 +12,6 @@ Sprint 3
 
 *Ilustración codigo orden*
 
-![menu compra](https://github.com/LuisGerardo814/Reposy/blob/master/imagen_wiki/ImagenesEjecucion/pago_codigo.png)
-
-*Ilustración codigo pago*
 
 ![menu compra](https://github.com/LuisGerardo814/Reposy/blob/master/imagen_wiki/ImagenesEjecucion/productos_codigo.png)
 
