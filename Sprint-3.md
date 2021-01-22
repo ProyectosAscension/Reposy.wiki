@@ -5,42 +5,38 @@ Sprint 3
 
 *Ilustración 128 Diseño Sprint 3*
 
-![image](https://user-images.githubusercontent.com/62117067/104832457-ce822700-5856-11eb-82d3-877f8d6c056a.png)
+![iniciousuario](https://github.com/LuisGerardo814/Reposy/blob/master/imagen_wiki/ImagenesEjecucion/iniciousuario_html.png)
 
-*Ilustración 129 Diseño para el Sprint 3*
+*Ilustración inicio usuario*
+
 
 ## *Codificación*
 
-![image](https://user-images.githubusercontent.com/62117067/104833363-beba1100-585d-11eb-9002-fed54cfd4e0e.png)
+![mensajes2](https://github.com/LuisGerardo814/Reposy/blob/master/imagen_wiki/ImagenesEjecucion/ordenes_codigo.png)
 
-*Ilustración 130 Codificación Sprint 3*
+*Ilustración codigo orden*
 
-![image](https://user-images.githubusercontent.com/62117067/104833379-d6919500-585d-11eb-9013-b3af156d651a.png)
+![menu compra](https://github.com/LuisGerardo814/Reposy/blob/master/imagen_wiki/ImagenesEjecucion/pago_codigo.png)
 
-*Ilustración 131 Index Sprint 3*
+*Ilustración codigo pago*
 
-![image](https://user-images.githubusercontent.com/62117067/104833394-f6c15400-585d-11eb-8a99-99ecdad79e1c.png)
+![menu compra](https://github.com/LuisGerardo814/Reposy/blob/master/imagen_wiki/ImagenesEjecucion/productos_codigo.png)
 
-*Ilustración 132 S3 Consulta*
-
-![image](https://user-images.githubusercontent.com/62117067/104833426-2cfed380-585e-11eb-8a17-a5c5b6f7abd7.png)
-
-*Ilustración 133 Consulta*
-
-![image](https://user-images.githubusercontent.com/62117067/104833486-87982f80-585e-11eb-9555-bbb6a197538d.png)
-
-Ilustración 134 Consulta para Sprint 3
+*Ilustración codigo productos*
 
 ## *Pruebas*
 
-![image](https://user-images.githubusercontent.com/62117067/104833501-bc0beb80-585e-11eb-9f13-8e0e94ca38ff.png)
+![menu compra](https://github.com/LuisGerardo814/Reposy/blob/master/imagen_wiki/ImagenesEjecucion/ordenes_html.png)
 
-*Ilustración 135 Pruebas de la Codificación Sprint 3*
+*Ilustración prueba ordenes*
 
+![menu compra](https://github.com/LuisGerardo814/Reposy/blob/master/imagen_wiki/ImagenesEjecucion/pago_html.png)
 
-![image](https://user-images.githubusercontent.com/62117067/104833580-3fc5d800-585f-11eb-9cec-9968f314aad4.png)
+*Ilustración prueba pago*
 
-*Ilustración 136 Prueba S3*
+![menu compra](https://github.com/LuisGerardo814/Reposy/blob/master/imagen_wiki/ImagenesEjecucion/productos_html1.png)
+
+*Ilustración prueba productos*
 
 ## *Pruebas Test Rail*
 
