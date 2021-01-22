@@ -7,13 +7,6 @@
 
 ## **Codificación**
 
-![iniciousuario](https://github.com/LuisGerardo814/Reposy/blob/master/imagen_wiki/ImagenesEjecucion/registro_codigo.png)
-
-*Ilustración codigo registro*
-
-![iniciousuario](https://github.com/LuisGerardo814/Reposy/blob/master/imagen_wiki/ImagenesEjecucion/registro_codigo2.png)
-
-*Ilustración codigo registro*
 
 ![iniciousuario](https://github.com/LuisGerardo814/Reposy/blob/master/imagen_wiki/ImagenesEjecucion/ubicacion_codigo.png)
 
