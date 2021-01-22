@@ -17,7 +17,9 @@
 
 ## **Pruebas**
 
+![menu compra](https://github.com/LuisGerardo814/Reposy/blob/master/imagen_wiki/ImagenesEjecucion/pago_html.png)
 
+*Ilustración prueba pago*
 
 ![iniciousuario](https://github.com/LuisGerardo814/Reposy/blob/master/imagen_wiki/ImagenesEjecucion/ubicacion_html.png)
 
