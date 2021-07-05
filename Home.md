@@ -14,6 +14,6 @@ ___
   |@LuisGerardo814| Programador  :computer: |Activo|
   |@Danae| Programador  :computer: |Activo|
   |@Karina-Vsqz | Analista :mag: |Activo|
-  |@Adrián González-17| Programador :mag: |Desactivo|
+  |@Adrián González-17| Programador :mag: |Inactivo|
   
 ___
