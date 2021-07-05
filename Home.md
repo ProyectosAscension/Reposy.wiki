@@ -7,10 +7,10 @@ Bienvenido a la Wiki de Pizzeria Asuncion, la wiki del repositorio nos ayuda a c
 ___
 ### Integrantes del equipo
 
- | **Nombre** | **Rol** | ** Status** |
+ | **Nombre** | **Rol** | **Status** |
   |------------|-----|--------|
   |@AxayacatlS | Lider del Proyecto :information_desk_person:|Activo|
-  |@DamGL    |Programador :computer: |Inactivo|
+  |@DamGL    |Lider del Proyecto :information_desk_person: |Inactivo|
   |@LuisGerardo814| Programador  :computer: |Activo|
   |@Danae| Programador  :computer: |Activo|
   |@Karina-Vsqz | Analista :mag: |Activo|
