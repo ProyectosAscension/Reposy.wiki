@@ -1,7 +1,7 @@
 # Sprint 5
 ## **Diseño**
 
-![iniciousuario](https://github.com/LuisGerardo814/Reposy/blob/master/imagen_wiki/ImagenesEjecucion/iniciousuario_html.png)
+![iniciousuario](https://github.com/ProyectosAscension/Reposy/blob/master/Dana/images/Imagen1.png)
 
 *Imagen 97 Acceso a través botón a cámara*
 *Imagen 98 Modelo 3D interactivo*
