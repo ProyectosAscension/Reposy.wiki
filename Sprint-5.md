@@ -1,7 +1,7 @@
 # Sprint 5
 ## **Diseño**
 
-(https://github.com/ProyectosAscension/Reposy/blob/master/Dana/images/Imagen1.png)
+![ ](https://github.com/ProyectosAscension/Reposy/blob/master/Dana/images/Imagen1.png)
 *Imagen 97 Acceso a través botón a cámara*
 
 (https://github.com/ProyectosAscension/Reposy/blob/master/imagen_wiki/Img2.png)
