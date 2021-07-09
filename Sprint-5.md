@@ -24,6 +24,7 @@
 *Imagen 101 Diseño de interfaz de entorno de modelos 3D*
 
 ![ ](https://github.com/ProyectosAscension/Reposy/blob/master/imagen_wiki/Img6.png)
+
 *Imagen 102 Ajustes de Objetos 3D*
 
 ![ ](https://github.com/ProyectosAscension/Reposy/blob/master/imagen_wiki/Img7.png)
